@@ -20,7 +20,7 @@ python outputs\pickle_match_tokyo\picklematch_tokyo_app.py --init-only
 
 `render.yaml` is a Circle Match-compatible Blueprint. It starts the app with a persistent 1 GB disk mounted at `/var/data` and checks `/healthz`.
 
-1. Connect `yuumaokamori015710-droid/picklematch_tokyo` in Render and create the Blueprint service.
+1. Connect `Sapiense2026/picklematch_tokyo` in Render and create the Blueprint service.
 2. Set `PICKLEMATCH_CONTACT_EMAIL` to the real operations address.
 3. Set `PICKLEMATCH_SITE_BASE_URL` to the Render URL first, then replace it with the HTTPS custom domain once DNS is active.
 4. In Render, add the chosen custom domain. Configure the exact DNS record Render displays at the domain provider and wait for HTTPS to become active.
